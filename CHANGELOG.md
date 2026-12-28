@@ -6,6 +6,11 @@ the same PR as the change.
 
 ## [Unreleased]
 
+### Added
+
+- Category in the integration manifest, so the Home Assistant Marketplace (HACS) can list it under
+  LED strips and controllers.
+
 ## [0.1.1] - 2026-11-24
 
 ### Fixed
