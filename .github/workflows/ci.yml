@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Tests
         # Same Python and Pillow as Home Assistant 2026.4.
         run: uv run --python 3.14 --with pytest==8.4.2 --with pillow==12.2.0 python -m pytest -q tests
